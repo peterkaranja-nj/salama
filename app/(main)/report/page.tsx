@@ -1,14 +1,22 @@
 'use client'
-import { useState, useEffect } from 'react'
+import { useState, useEffect, Suspense } from 'react'
 import Link from 'next/link'
 import { useSearchParams, useRouter } from 'next/navigation'
-import { ArrowLeft, ArrowRight, MapPin, Camera, Phone, CheckCircle, Warning } from '@phosphor-icons/react'
+import { ArrowLeft, ArrowRight, MapPin, Camera, CheckCircle, Warning } from '@phosphor-icons/react'
 import { REPORT_CATEGORIES, CATEGORY_CONFIG, NAIROBI_WARDS, type IncidentCategory } from '@/lib/data'
 import { MiniMap } from '@/components/map/MiniMap'
 
 type Step = 'category' | 'location' | 'details' | 'verify' | 'done'
 
 export default function ReportPage() {
+  return (
+    <Suspense fallback={<div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#FAFAF8', fontFamily: "'DM Sans',sans-serif", color: '#6B7280' }}>Loading…</div>}>
+      <ReportPageInner />
+    </Suspense>
+  )
+}
+
+function ReportPageInner() {
   useEffect(() => { document.title = 'Salama | Report an Incident' }, [])
   const router = useRouter()
   const params = useSearchParams()
