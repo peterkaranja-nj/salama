@@ -17,7 +17,7 @@ export function Footer() {
               <span style={{ fontFamily: "'Space Grotesk',sans-serif", fontWeight: 700, fontSize: 18 }}>Salama</span>
             </div>
             <p style={{ fontSize: 14, color: 'rgba(255,255,255,0.5)', lineHeight: 1.7, maxWidth: 260 }}>
-              Bridging Nairobi's citizens and ward authorities through transparent, accountable civic technology.
+              Bridging Nairobi&apos;s citizens and ward authorities through transparent, accountable civic technology.
             </p>
             <div style={{ marginTop: 20, display: 'flex', gap: 12 }}>
               {[Phone, Envelope, Globe].map((Icon, i) => (

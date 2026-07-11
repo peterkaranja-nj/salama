@@ -1,6 +1,6 @@
 'use client'
 import { useEffect, useRef } from 'react'
-import { CheckCircle, Clock, ChartBar, Shield } from '@phosphor-icons/react'
+import { CheckCircle, ChartBar, Shield } from '@phosphor-icons/react'
 import { WARD_STATS } from '@/lib/data'
 
 const STEPS = [
@@ -92,7 +92,7 @@ export function HowItWorksSection() {
                   Ward Resolution<br />Leaderboard
                 </h3>
                 <p style={{ fontSize: 14, color: 'rgba(255,255,255,0.65)', maxWidth: 280 }}>
-                  Every ward's response time is public. Slow officers get noticed.
+                  Every ward&apos;s response time is public. Slow officers get noticed.
                 </p>
               </div>
 

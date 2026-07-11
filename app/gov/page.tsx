@@ -1,8 +1,8 @@
 'use client'
 import { useEffect } from 'react'
-import { PLACEHOLDER_INCIDENTS, WARD_STATS, CATEGORY_CONFIG } from '@/lib/data'
+import { PLACEHOLDER_INCIDENTS } from '@/lib/data'
 import { statusBadgeClass, statusLabel } from '@/lib/utils'
-import { CheckCircle, Clock, Warning, ChatText, CaretRight } from '@phosphor-icons/react'
+import { CheckCircle, ChatText } from '@phosphor-icons/react'
 import Link from 'next/link'
 
 export default function GovPortalPage() {
@@ -46,7 +46,6 @@ export default function GovPortalPage() {
             <span style={{ fontSize:13, color:'#6B7280' }}>Sorted by severity + upvotes</span>
           </div>
           {myWardIncidents.map((inc, i) => {
-            const cat = CATEGORY_CONFIG[inc.category]
             const slaHours = inc.status === 'pending' ? 36 : 0
             return (
               <div key={inc.id} style={{ padding:'16px 24px', borderBottom: i < myWardIncidents.length-1 ? '1px solid #F9F9F8' : 'none', display:'flex', alignItems:'center', gap:16, flexWrap:'wrap' }}>

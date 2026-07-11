@@ -53,8 +53,8 @@ export default function ReportPage() {
         {/* STEP 1: Category */}
         {step === 'category' && (
           <div>
-            <h1 style={{ fontFamily: "'Space Grotesk',sans-serif", fontSize: 32, fontWeight: 700, color: '#111111', marginBottom: 8 }}>What's the issue?</h1>
-            <p style={{ color: '#6B7280', marginBottom: 32, fontSize: 16 }}>Choose the category that best describes what you're reporting.</p>
+            <h1 style={{ fontFamily: "'Space Grotesk',sans-serif", fontSize: 32, fontWeight: 700, color: '#111111', marginBottom: 8 }}>What&apos;s the issue?</h1>
+            <p style={{ color: '#6B7280', marginBottom: 32, fontSize: 16 }}>Choose the category that best describes what you&apos;re reporting.</p>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 14 }}>
               {REPORT_CATEGORIES.map(cat => {
                 const config = CATEGORY_CONFIG[cat.id]

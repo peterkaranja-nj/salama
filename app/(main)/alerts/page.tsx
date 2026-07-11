@@ -1,7 +1,7 @@
 'use client'
 import { useEffect } from 'react'
 import Link from 'next/link'
-import { Warning, Bell, MapPin, Clock, ArrowUpRight, Shield } from '@phosphor-icons/react'
+import { Bell, MapPin, Clock, ArrowUpRight, Shield } from '@phosphor-icons/react'
 
 const ALERTS = [
   {

@@ -16,20 +16,17 @@ export default function MapPage() {
   const mapRef = useRef<import('leaflet').Map | null>(null)
   const [selected, setSelected] = useState<string | null>(null)
   const [filter, setFilter] = useState<string>('all')
-  const [sidebarOpen, setSidebarOpen] = useState(false)
+  const [sidebarOpen, setSidebarOpen] = useState<boolean>(
+    () => typeof window !== 'undefined' ? window.innerWidth >= 768 : false
+  )
 
   const selectedInc = PLACEHOLDER_INCIDENTS.find(i => i.id === selected)
   const shown = PLACEHOLDER_INCIDENTS.filter(i => filter === 'all' || i.category === filter)
 
   useEffect(() => {
-    // default sidebar open only on wide screens
-    setSidebarOpen(window.innerWidth >= 768)
-  }, [])
-
-  useEffect(() => {
     if (!mapElRef.current || mapRef.current) return
     import('leaflet').then(L => {
-      if (!mapElRef.current || (mapElRef.current as any)._leaflet_id) return
+      if (!mapElRef.current || (mapElRef.current as HTMLDivElement & { _leaflet_id?: number })._leaflet_id) return
       const map = L.map(mapElRef.current, {
         center: [-1.286, 36.817], zoom: 12,
         zoomControl: false, attributionControl: false,

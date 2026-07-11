@@ -25,7 +25,7 @@ export function CategorySection() {
           <div>
             <span className="section-eyebrow" style={{ marginBottom: 16, display: 'flex' }}>Report categories</span>
             <h2 style={{ fontFamily: "'Space Grotesk',sans-serif", fontSize: 'clamp(28px,3.5vw,42px)', fontWeight: 700, color: '#111111', lineHeight: 1.15, letterSpacing: '-0.02em' }}>
-              What's affecting<br />your neighbourhood?
+              What&apos;s affecting<br />your neighbourhood?
             </h2>
           </div>
           <p style={{ fontSize: 16, color: '#6B7280', lineHeight: 1.7, maxWidth: 360 }}>

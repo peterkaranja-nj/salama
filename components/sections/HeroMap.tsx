@@ -29,7 +29,7 @@ export function HeroMap() {
 
     import('leaflet').then((L) => {
       if (!mapElRef.current) return
-      if ((mapElRef.current as any)._leaflet_id) return
+      if ((mapElRef.current as HTMLDivElement & { _leaflet_id?: number })._leaflet_id) return
 
       const map = L.map(mapElRef.current, {
         center: [-1.286, 36.817],

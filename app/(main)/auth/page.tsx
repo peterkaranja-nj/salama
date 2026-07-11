@@ -1,7 +1,7 @@
 'use client'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
-import { Phone, ArrowRight, Shield, Eye, EyeSlash } from '@phosphor-icons/react'
+import { Phone, ArrowRight, Shield } from '@phosphor-icons/react'
 
 export default function AuthPage() {
   useEffect(() => { document.title = 'Salama | Sign In' }, [])
@@ -22,7 +22,7 @@ export default function AuthPage() {
           style={{ width: '100%', height: '100%', objectFit: 'cover', position: 'absolute', top: 0, left: 0 }} />
         <div style={{ position: 'absolute', inset: 0, background: 'rgba(17,17,17,0.6)' }} />
         <div style={{ position: 'relative', padding: 'clamp(24px,5vw,48px)', display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', height: '100%', minHeight: 260 }}>
-          <h2 style={{ fontFamily: "'Space Grotesk',sans-serif", fontSize: 28, fontWeight: 700, color: 'white', marginBottom: 12 }}>Join Nairobi's civic watchdog network.</h2>
+          <h2 style={{ fontFamily: "'Space Grotesk',sans-serif", fontSize: 28, fontWeight: 700, color: 'white', marginBottom: 12 }}>Join Nairobi&apos;s civic watchdog network.</h2>
           <p style={{ fontSize: 16, color: 'rgba(255,255,255,0.65)', lineHeight: 1.6 }}>Your identity stays private. Your voice gets heard.</p>
         </div>
       </div>

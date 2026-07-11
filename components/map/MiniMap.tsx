@@ -25,11 +25,11 @@ export function MiniMap({
 
   useEffect(() => {
     if (!containerRef.current) return
-    if ((containerRef.current as any)._leaflet_id) return
+    if ((containerRef.current as HTMLDivElement & { _leaflet_id?: number })._leaflet_id) return
 
     import('leaflet').then((L) => {
       if (!containerRef.current) return
-      if ((containerRef.current as any)._leaflet_id) return
+      if ((containerRef.current as HTMLDivElement & { _leaflet_id?: number })._leaflet_id) return
 
       const map = L.map(containerRef.current, {
         center: [lat, lng],
